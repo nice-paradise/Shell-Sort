@@ -70,6 +70,6 @@ public class ShellSort {
     }
 
     public double getTimeMs() {
-        return timeNanos / 1_000_000.0;
+        return timeNanos / 1_000_000.0; //превращяем в миллисекунды 
     }
 }
